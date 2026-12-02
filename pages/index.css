@@ -32,7 +32,7 @@
   height: 39px;
 }
 
-.header__nav_link {
+.header__nav-link {
   display: flex;
   gap: 15px;
   list-style-type: none;
@@ -64,7 +64,7 @@
   max-width: 683px;
 }
 
-.footer {
+.footer__schedule {
   color: black;
   display: flex;
   justify-content: space-between;
